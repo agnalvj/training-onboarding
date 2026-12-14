@@ -1,0 +1,9 @@
+# The client-facing alias remains "local-llama" to match the starter spec.
+# It routes to DeepSeek Flash through the official DeepSeek API.
+# Set DEEPSEEK_API_KEY in the shell before starting LiteLLM; never commit the key.
+model_list:
+  - model_name: local-llama
+    litellm_params:
+      model: deepseek/deepseek-flash
+      api_base: https://api.deepseek.com
+      api_key: os.environ/DEEPSEEK_API_KEY
